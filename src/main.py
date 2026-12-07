@@ -14,7 +14,7 @@ def main_menu():
         
         choice = input(">> ")
         if choice in ("3", "q"):
-            break()
+            break
 
 
 def main():
