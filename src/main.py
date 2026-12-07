@@ -16,6 +16,7 @@ MENU_OPTIONS = {
 
 def main_menu():
     while True:
+        # _ is a throwaway since we don't use it and only want the label, but still want to unpack the tuple in MENU_OPTIONS
         for key, (label, _) in MENU_OPTIONS.items():
             print(f"[bold cyan]{key}[/bold cyan] -- {label}")
 
