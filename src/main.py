@@ -1,8 +1,38 @@
 # src/main.py
 from rich import print
+from rich.table import Table
+
+test_entry = {
+    "name": "Iron Ore",
+    "have": 12,
+    "need": 50,
+}
+
+data = [test_entry]
 
 def view_list():
-    print("[green]Viewing list...[/green]")
+    if not data:
+        print("[yellow]There are no enties yet...[/yellow]")
+        return
+
+    table = Table(title="List Tracker")
+    table.add_column("Item", style="cyan")
+    table.add_column("Have", justify="right", style="green")
+    table.add_column("Need", justify="right", style="magenta")
+    table.add_column("Remaining", justify="right", style="bold")
+
+    for entry in data:
+        remaining = max(0, entry["need"] - entry["have"])
+        table.add_row(
+            entry["name"],
+            str(entry["have"]),
+            str(entry["need"]),
+            str(remaining)
+        )
+
+    print(table)
+    
+    
 
 def add_update():
     print("[yellow]Adding or updating...[/yellow]")
