@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Iron Ore",
+        "have": 12,
+        "need": 50
+    },
+    {
+        "name": "Copper Bar",
+        "have": 30,
+        "need": 30
+    },
+    {
+        "name": "Mithril Ingot",
+        "have": 0,
+        "need": 25
+    },
+    {
+        "name": "Leather Scraps",
+        "have": 65,
+        "need": 40
+    },
+    {
+        "name": "Arcane Dust",
+        "have": 8,
+        "need": 15
+    },
+    {
+        "name": "Shadow Essence",
+        "have": 3,
+        "need": 10
+    },
+    {
+        "name": "Starlight Thread",
+        "have": 100,
+        "need": 100
+    }
+]
