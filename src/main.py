@@ -9,7 +9,7 @@ MenuItems = {
 from rich import print
 def main_menu():
     while True:
-        for index, item in enumerate(MenuItems):
+        for index, item in enumerate(MenuItems, 1):
             print(f"{index} -- {item}")
         
         choice = input(">> ")
