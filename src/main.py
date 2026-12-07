@@ -1,15 +1,20 @@
 # src/main.py
 
 MenuItems = {
-    "Item 1",
-    "Item 2",
-    "Item 3",
+    "View list",
+    "Add/Update",
+    "Quit",
 }
 
 from rich import print
 def main_menu():
-    for index, item in enumerate(MenuItems):
-        print(f"{index} -- {item}")
+    while True:
+        for index, item in enumerate(MenuItems):
+            print(f"{index} -- {item}")
+        
+        choice = input(">> ")
+        if choice in ("3", "q"):
+            break()
 
 
 def main():
